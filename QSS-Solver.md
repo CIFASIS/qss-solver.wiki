@@ -16,15 +16,30 @@ The GUI has the following features:
  * It invokes GnuPlot to plot the simulation output trajectories.
  * It shows statistics about simulations (number of steps, simulation time, etc.).
 
-# How to Install 
+## How to Install 
 
-# Using QSS Solver GUI
+## Using QSS Solver GUI
 
-## 
+# Load a model
+
+# Creating a new model
+
+# Import SBML models
+
+# Compile and Run models
+
+![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
+
+
+# Run Models
+
+# Debug generated model instances
+
+# View Simulation Logs
+
+# Plot Simulation Results
 
 ## Application Settings
-
-From the settings folder 
 
 ![application_settings](https://github.com/CIFASIS/qss-solver/assets/23533162/37b86c9b-2305-4531-9a35-44e99f7c694c)
 
@@ -48,29 +63,14 @@ Both the GUI and MicroModelica compiler use environment variables for the
   * Waiting Time: Log synchronization information in parallel simulations.
   * Generate Weights File: Save all the variables changes information into a binary file, useful for semi-static partitioning of parallel simulations. This option implies Variable Changes.
 
-# Compiler options:
-    * -d <flag>, --debug <flag>
-                Sets the simulation debug <flag>, the debug information is written in the log file generated 
-                by the Stand--Alone QSS solver and is an OR combination of the following possibilities: 
--e, --external-structure-file <file>
-                Read model incidence matrices from <file>.
--f, --force 
-                Force external package compilation.
--h, --help      Display this information and exit
--i <path>, --include <path>
-                Include <path> in the library path search.          
--o <file>, --output <file>
-                Sets the output to <file>
--s, --settings-only
-                Generate only the settings (.ini) file.
--t, --test
-                Don't generate GiNaC expressions for testing code structure.
--v, --version   Display version information and exit
+# Additional Compiler Options:
+  * -e, --external-structure-file <file> Read model incidence matrices from <file>.
+  * -f, --force Force external package compilation.
+  *-i <path>, --include <path> Include <path> in the library path search.          
+  * -o <file>, --output <file> Sets the output to <file>
+  * -s, --settings-only Generate only the settings (.ini) file.
 
 
 
-## Simulation Logs
-
-## Plot Simulation Results
 
 # How to compile
