@@ -22,17 +22,17 @@ The GUI has the following features:
 
 ###  Load a Model
 
-### Create a new model
+### Create a New Model
 
-### Import SBML models
+### Import SBML Models
 
-### Compile and Run models
+### Compile and Run Models
 
 ![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
 
 ### Run Models
 
-### Debug generated model instances
+### Debug Generated Model Instances
 
 ### View Simulation Logs
 
@@ -42,7 +42,7 @@ The GUI has the following features:
 
 ![application_settings](https://github.com/CIFASIS/qss-solver/assets/23533162/37b86c9b-2305-4531-9a35-44e99f7c694c)
 
-### Compiler flags
+### Compiler Flags
 ### Environment Variables
 
 Both the GUI and MicroModelica compiler use environment variables for the 
@@ -68,4 +68,3 @@ Both the GUI and MicroModelica compiler use environment variables for the
   *-i <path>, --include <path> Include <path> in the library path search.          
   * -o <file>, --output <file> Sets the output to <file>
   * -s, --settings-only Generate only the settings (.ini) file.
-
