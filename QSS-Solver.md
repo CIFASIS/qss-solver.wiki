@@ -20,9 +20,9 @@ The GUI has the following features:
 
 ## Using QSS Solver GUI
 
-# Load a model
+###  Load a Model
 
-# Creating a new model
+# Create a new model
 
 # Import SBML models
 
