@@ -22,34 +22,33 @@ The GUI has the following features:
 
 ###  Load a Model
 
-# Create a new model
+### Create a new model
 
-# Import SBML models
+### Import SBML models
 
-# Compile and Run models
+### Compile and Run models
 
 ![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
 
+### Run Models
 
-# Run Models
+### Debug generated model instances
 
-# Debug generated model instances
+### View Simulation Logs
 
-# View Simulation Logs
-
-# Plot Simulation Results
+### Plot Simulation Results
 
 ## Application Settings
 
 ![application_settings](https://github.com/CIFASIS/qss-solver/assets/23533162/37b86c9b-2305-4531-9a35-44e99f7c694c)
 
-# Compiler flags
-# Environment Variables
+### Compiler flags
+### Environment Variables
 
 Both the GUI and MicroModelica compiler use environment variables for the 
 
-# Commands
-# Debugging Options
+### Commands
+### Debugging Options
   * Enable All: Enable all the debug flags.
   * Dt: Log dt parameter changes in parallel simulations.
   * External Events: Log step information for each external event in parallel simulations.
@@ -63,14 +62,10 @@ Both the GUI and MicroModelica compiler use environment variables for the
   * Waiting Time: Log synchronization information in parallel simulations.
   * Generate Weights File: Save all the variables changes information into a binary file, useful for semi-static partitioning of parallel simulations. This option implies Variable Changes.
 
-# Additional Compiler Options:
+### Additional Compiler Options:
   * -e, --external-structure-file <file> Read model incidence matrices from <file>.
   * -f, --force Force external package compilation.
   *-i <path>, --include <path> Include <path> in the library path search.          
   * -o <file>, --output <file> Sets the output to <file>
   * -s, --settings-only Generate only the settings (.ini) file.
 
-
-
-
-# How to compile
