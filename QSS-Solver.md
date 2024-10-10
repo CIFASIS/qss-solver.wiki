@@ -68,3 +68,5 @@ Both the GUI and MicroModelica compiler use environment variables for the
   *-i <path>, --include <path> Include <path> in the library path search.          
   * -o <file>, --output <file> Sets the output to <file>
   * -s, --settings-only Generate only the settings (.ini) file.
+
+
