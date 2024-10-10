@@ -26,9 +26,7 @@ The GUI has the following features:
 
 ### Import SBML Models
 
-### Compile and Run Models
-
-![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
+### Model Annotations
 
 * **bMMO_Description**
 * **MMO_MinStep**
@@ -72,6 +70,9 @@ The GUI has the following features:
 * **MMO_XOutput**
 * **MMO_CVODEMaxOrder**
 
+### Compile and Run Models
+
+![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
 
 ### Run Models
 
