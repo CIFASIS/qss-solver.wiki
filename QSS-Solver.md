@@ -66,7 +66,7 @@ The GUI has the following features:
 * **MMO_RHS_ST**
 * **MMO_LHS_DSC**
 * **MMO_SD**
-* *MMO_SZ**
+* **MMO_SZ**
 * **MMO_Event_Id**
 * **MMO_RandomSeed**
 * **MMO_XOutput**
