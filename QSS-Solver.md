@@ -30,6 +30,49 @@ The GUI has the following features:
 
 ![run](https://github.com/user-attachments/assets/6ed5a5b2-6647-48bd-8246-95b0fc2a4814)
 
+* **bMMO_Description**
+* **MMO_MinStep**
+* **MMO_ZCHyst**
+* **MMO_DerDelta**
+* **MMO_Weight**
+* **MMO_Period**
+* **MMO_SymDiff**
+* **MMO_OutputType**
+* **MMO_Scheduler**
+* **MMO_LPS**
+* **MMO_Output**
+* **MMO_NodeSize**
+* **MMO_Parallel**
+* **MMO_PartitionMethod**
+* **MMO_DT_Min**
+* **MMO_Imbalance**
+* **MMO_ReorderPartition**
+* **MMO_DebugGraph**
+* **MMO_GenerateArch**
+* **MMO_DT_Synch**
+* **MMO_PatohSettings**
+* **MMO_ScotchSettings**
+* **MMO_MetisSettings**
+* **MMO_BDF_Part**
+* **MMO_BDF_PDepth**
+* **MMO_BDF_Max_Step**
+* **MMO_StoreData**
+* **MMO_SH**
+* **MMO_HD**
+* **MMO_DH**
+* **MMO_HZ**
+* **MMO_HH**
+* **MMO_LHS_ST**
+* **MMO_RHS_ST**
+* **MMO_LHS_DSC**
+* **MMO_SD**
+* *MMO_SZ**
+* **MMO_Event_Id**
+* **MMO_RandomSeed**
+* **MMO_XOutput**
+* **MMO_CVODEMaxOrder**
+
+
 ### Run Models
 
 ### Debug Generated Model Instances
