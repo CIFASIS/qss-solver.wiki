@@ -5,7 +5,7 @@ The QSS Solver is a modeling and simulation environment for continuous and hybri
  * CVODE
  * IDA
 
-Models are described using a subset of the standard Modelica language called μ–Modelica (the language specification can be found [here](http://www.cifasis-conicet.gov.ar/jfernandez/micromodelica/micromodelicaspec.pdf)), the compiler extracts all the structural information needed and automatically generates the plain C code that contains an appropiate model definition needed by the QSS Solver engine together with all the configuration files (makefiles, config, etc.).
+Models are described using a subset of the standard Modelica language called μ–Modelica (the language specification can be found [here](https://www.cifasis-conicet.gov.ar/jfernandez/mmoc-spec/mmospec.pdf)), the compiler extracts all the structural information needed and automatically generates the plain C code that contains an appropiate model definition needed by the QSS Solver engine together with all the configuration files (makefiles, config, etc.).
 
 The QSS Solver has a simple GUI interface that allows the end-user to access all the developed tools in a unified way.
 
