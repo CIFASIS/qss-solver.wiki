@@ -233,7 +233,7 @@ The GUI consists of several key panels and windows:
 #### 1. Menu Bar
 
 **Figure 2: File Menu Options**
-![File Menu](/home/joaquin/Pictures/Screenshots/file_menu.png)
+<img width="306" height="316" alt="file_menu" src="https://github.com/user-attachments/assets/dafffa7b-be58-4538-b2f7-8a5753a180ee" />
 
 The menu bar provides access to all major functions:
 
@@ -246,13 +246,13 @@ The menu bar provides access to all major functions:
 - **Help**: Documentation, About, Check for updates
 
 **Figure 3: Help Menu**
-![Help Menu](/home/joaquin/Pictures/Screenshots/help_menu.png)
+<img width="341" height="172" alt="help_menu" src="https://github.com/user-attachments/assets/3810906c-4831-47f1-9171-c3618348c2cc" />
 
 **Figure 14: Model Menu**
-![Model Menu](/home/joaquin/Pictures/Screenshots/model_menu.png)
+<img width="266" height="200" alt="model_menu" src="https://github.com/user-attachments/assets/d7e93638-53e1-45fe-8ec9-bc1cf8508e48" />
 
 **Figure 15: View Menu**
-![View Menu](/home/joaquin/Pictures/Screenshots/view_menu.png)
+<img width="189" height="116" alt="view_menu" src="https://github.com/user-attachments/assets/20cf71a6-dc71-4124-abca-19597080a8f5" />
 
 Additional menu options (Figures 14-15):
 - **Model**: Model-specific operations and validation
@@ -272,10 +272,11 @@ Quick access to frequently used functions:
 #### 3. Model Editor Panel
 
 **Figure 4: Empty Model Editor**
-![Empty Model Editor](/home/joaquin/Pictures/Screenshots/empty_model.png)
+<img width="1920" height="1080" alt="empty_model" src="https://github.com/user-attachments/assets/ddece862-f873-4a86-8fde-51454834a3fb" />
 
 **Figure 5: Model Editor with Loaded Model**
-![Loaded Model Editor](/home/joaquin/Pictures/Screenshots/loaded_model.png)
+<img width="1920" height="1080" alt="loaded_model" src="https://github.com/user-attachments/assets/2e548f6b-6f56-4e0f-9085-46b4da983c2f" />
+
 
 The main text editor for writing μ-Modelica code with features (Figures 4-5):
 
@@ -290,7 +291,7 @@ The main text editor for writing μ-Modelica code with features (Figures 4-5):
 #### 4. Compilation Panel
 
 **Figure 6: Messages and Compilation Panel**
-![Messages Panel](/home/joaquin/Pictures/Screenshots/messages.png)
+<img width="1914" height="246" alt="messages" src="https://github.com/user-attachments/assets/597e02cd-cca5-4279-8152-8a4a34d67f8e" />
 
 Shows compilation progress and messages (Figure 6):
 
@@ -302,13 +303,13 @@ Shows compilation progress and messages (Figure 6):
 #### 5. Simulation Control Panel
 
 **Figure 7: Application Settings**
-![Settings](/home/joaquin/Pictures/Screenshots/settings.png)
+<img width="1920" height="1080" alt="settings" src="https://github.com/user-attachments/assets/aeda442f-1b84-400a-919e-a187e0d49d35" />
 
 **Figure 8: Simulation Settings**
-![Simulation Settings](/home/joaquin/Pictures/Screenshots/sim_settings.png)
+<img width="665" height="774" alt="sim_settings" src="https://github.com/user-attachments/assets/d0bae63e-d78b-4457-89b2-e6ae0254ec61" />
 
 **Figure 9: Full Simulation Settings Dialog**
-![Full Simulation Settings](/home/joaquin/Pictures/Screenshots/full_sim_settings.png)
+<img width="665" height="774" alt="full_sim_settings" src="https://github.com/user-attachments/assets/133c9977-0460-4123-82cf-576c94bba398" />
 
 Configure and control simulation execution (Figures 7-9):
 
@@ -322,7 +323,7 @@ Configure and control simulation execution (Figures 7-9):
 #### 6. Plot Window
 
 **Figure 10: Plot Dock Window**
-![Plot Dock](/home/joaquin/Pictures/Screenshots/plot_dock.png)
+<img width="275" height="682" alt="plot_dock" src="https://github.com/user-attachments/assets/889937f2-7dc2-40f5-86cb-32d0d6cd05ed" />
 
 Interactive visualization of simulation results (Figure 10):
 
@@ -516,7 +517,7 @@ Real-time simulation performance metrics:
 #### Customization Options
 
 **Figure 11: Application Settings Dialog**
-![App Settings](/home/joaquin/Pictures/Screenshots/app_settings.png)
+<img width="666" height="632" alt="app_settings" src="https://github.com/user-attachments/assets/570c870d-42c5-4ea8-9b6b-1527a0fe80fc" />
 
 1. **Editor Preferences** (Figure 11):
    ```
@@ -636,7 +637,7 @@ Real-time simulation performance metrics:
 #### Python Integration
 
 **Figure 12: Python Console Integration**
-![Python Console](/home/joaquin/Pictures/Screenshots/python_console.png)
+<img width="1914" height="246" alt="python_console" src="https://github.com/user-attachments/assets/289aa824-c551-4a94-b298-40e1ec3574c5" />
 
 - Python console widget for data analysis (Figure 12)
 - NumPy/Pandas integration for data manipulation
@@ -645,7 +646,7 @@ Real-time simulation performance metrics:
 #### Command Line Integration
 
 **Figure 13: Linux Console Usage**
-![Linux Console](/home/joaquin/Pictures/Screenshots/linux_console.png)
+<img width="1914" height="246" alt="linux_console" src="https://github.com/user-attachments/assets/db2281ff-aa7a-4793-9ae7-24a62baa5be2" />
 
 For advanced users and automation (Figure 13):
 - Command-line interface for batch processing
