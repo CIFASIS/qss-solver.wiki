@@ -221,18 +221,42 @@ QSS methods are particularly efficient for large-scale systems and event-driven 
 
 The QSS Solver GUI provides an integrated development environment (IDE) for model creation, compilation, simulation, and analysis. The interface is designed to streamline the workflow from model definition to result visualization.
 
+**Figure 1: QSS Solver Main Interface**
+![QSS Solver Main Interface](/home/joaquin/Pictures/Screenshots/empty_gui.png)
+
+The main interface (Figure 1) shows the complete layout with all major components visible, including the menu bar, toolbar, model editor, compilation panel, and output areas.
+
 ### Main Interface Overview
 
 The GUI consists of several key panels and windows:
 
 #### 1. Menu Bar
-- **File**: New, Open, Save, Save As, Recent Files, Exit
+
+**Figure 2: File Menu Options**
+![File Menu](/home/joaquin/Pictures/Screenshots/file_menu.png)
+
+The menu bar provides access to all major functions:
+
+- **File**: New, Open, Save, Save As, Recent Files, Exit (see Figure 2)
 - **Edit**: Cut, Copy, Paste, Find, Replace, Preferences
 - **View**: Show/Hide panels, Zoom, Syntax highlighting options
 - **Build**: Compile, Clean, Rebuild
 - **Run**: Start simulation, Stop, Pause, Resume
 - **Tools**: Settings, Plugins, External tools
 - **Help**: Documentation, About, Check for updates
+
+**Figure 3: Help Menu**
+![Help Menu](/home/joaquin/Pictures/Screenshots/help_menu.png)
+
+**Figure 14: Model Menu**
+![Model Menu](/home/joaquin/Pictures/Screenshots/model_menu.png)
+
+**Figure 15: View Menu**
+![View Menu](/home/joaquin/Pictures/Screenshots/view_menu.png)
+
+Additional menu options (Figures 14-15):
+- **Model**: Model-specific operations and validation
+- **View**: Panel visibility and display options
 
 #### 2. Toolbar
 Quick access to frequently used functions:
@@ -246,7 +270,15 @@ Quick access to frequently used functions:
 - ![Settings] Simulation settings
 
 #### 3. Model Editor Panel
-The main text editor for writing μ-Modelica code with features:
+
+**Figure 4: Empty Model Editor**
+![Empty Model Editor](/home/joaquin/Pictures/Screenshots/empty_model.png)
+
+**Figure 5: Model Editor with Loaded Model**
+![Loaded Model Editor](/home/joaquin/Pictures/Screenshots/loaded_model.png)
+
+The main text editor for writing μ-Modelica code with features (Figures 4-5):
+
 - **Syntax Highlighting**: Color-coded keywords, strings, comments
 - **Auto-completion**: Intelligent code completion for μ-Modelica constructs
 - **Error Detection**: Real-time syntax checking with underlined errors
@@ -256,14 +288,30 @@ The main text editor for writing μ-Modelica code with features:
 - **Multiple Tabs**: Work with multiple models simultaneously
 
 #### 4. Compilation Panel
-Shows compilation progress and messages:
+
+**Figure 6: Messages and Compilation Panel**
+![Messages Panel](/home/joaquin/Pictures/Screenshots/messages.png)
+
+Shows compilation progress and messages (Figure 6):
+
 - **Output Console**: Displays compiler output, warnings, and errors
 - **Error List**: Clickable error messages that jump to source line
 - **Progress Bar**: Visual compilation progress indicator
 - **Compilation Log**: Detailed compilation information
 
 #### 5. Simulation Control Panel
-Configure and control simulation execution:
+
+**Figure 7: Application Settings**
+![Settings](/home/joaquin/Pictures/Screenshots/settings.png)
+
+**Figure 8: Simulation Settings**
+![Simulation Settings](/home/joaquin/Pictures/Screenshots/sim_settings.png)
+
+**Figure 9: Full Simulation Settings Dialog**
+![Full Simulation Settings](/home/joaquin/Pictures/Screenshots/full_sim_settings.png)
+
+Configure and control simulation execution (Figures 7-9):
+
 - **Integration Method Selection**: Dropdown with all available methods
 - **Time Settings**: Start time, stop time, output interval
 - **Tolerance Settings**: Relative and absolute tolerances
@@ -272,7 +320,12 @@ Configure and control simulation execution:
 - **Real-time Monitoring**: Current simulation time display
 
 #### 6. Plot Window
-Interactive visualization of simulation results:
+
+**Figure 10: Plot Dock Window**
+![Plot Dock](/home/joaquin/Pictures/Screenshots/plot_dock.png)
+
+Interactive visualization of simulation results (Figure 10):
+
 - **Multiple Plot Types**: Line plots, scatter plots, phase plots
 - **Variable Selection**: Checkboxes to select variables to plot
 - **Zoom and Pan**: Mouse-controlled navigation
@@ -462,7 +515,10 @@ Real-time simulation performance metrics:
 
 #### Customization Options
 
-1. **Editor Preferences**:
+**Figure 11: Application Settings Dialog**
+![App Settings](/home/joaquin/Pictures/Screenshots/app_settings.png)
+
+1. **Editor Preferences** (Figure 11):
    ```
    Font: Consolas, 12pt
    Tab Size: 4 spaces
@@ -578,9 +634,23 @@ Real-time simulation performance metrics:
 - Interface with external toolboxes
 
 #### Python Integration
-- Python console widget for data analysis
+
+**Figure 12: Python Console Integration**
+![Python Console](/home/joaquin/Pictures/Screenshots/python_console.png)
+
+- Python console widget for data analysis (Figure 12)
 - NumPy/Pandas integration for data manipulation
 - Matplotlib integration for custom plots
+
+#### Command Line Integration
+
+**Figure 13: Linux Console Usage**
+![Linux Console](/home/joaquin/Pictures/Screenshots/linux_console.png)
+
+For advanced users and automation (Figure 13):
+- Command-line interface for batch processing
+- Scriptable simulation workflows
+- Integration with external build systems
 
 ### MicroModelica Compiler (mmoc)
 
