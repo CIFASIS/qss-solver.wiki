@@ -1,4 +1,4 @@
-# QSS Solver 5.0.0 User Manual
+# QSS Solver
 
 ## Table of Contents
 1. [Introduction](#introduction)
