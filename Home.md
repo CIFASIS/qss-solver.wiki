@@ -222,7 +222,8 @@ QSS methods are particularly efficient for large-scale systems and event-driven 
 The QSS Solver GUI provides an integrated development environment (IDE) for model creation, compilation, simulation, and analysis. The interface is designed to streamline the workflow from model definition to result visualization.
 
 **Figure 1: QSS Solver Main Interface**
-![QSS Solver Main Interface](/home/joaquin/Pictures/Screenshots/empty_gui.png)
+![QSS Solver Main Interface]
+<img width="1920" height="1080" alt="empty_gui" src="https://github.com/user-attachments/assets/83899f3c-e1a4-46e1-a355-8a4c294a2bfc" />)
 
 The main interface (Figure 1) shows the complete layout with all major components visible, including the menu bar, toolbar, model editor, compilation panel, and output areas.
 
